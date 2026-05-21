@@ -4,7 +4,7 @@ export default function manifest(): MetadataRoute.Manifest {
   return {
     name: "SportyTadka — AI Sports Companion",
     short_name: "SportyTadka",
-    description: "AI-powered live scores, summaries, and stories across Cricket, Football, Tennis, F1, and NBA.",
+    description: "AI-powered live scores and stories across Cricket, Football, Tennis, F1, and NBA.",
     start_url: "/",
     display: "standalone",
     background_color: "#07070d",
